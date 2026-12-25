@@ -11,7 +11,7 @@
 
 ## 🎬 O resultado
 
-<div align="center"><img src="docs/telas/mergulho.gif" alt="Trecho do exemplo: a capa com o artista e a lista de shows do mês" width="320"></div>
+<div align="center"><img src="docs/telas/exemplo.gif" alt="Trecho do exemplo: a capa com o artista e a lista de shows do mês" width="320"></div>
 
 <img src="docs/telas/exemplo.jpg" alt="Exemplo de agenda animada: capa com o artista, close e a lista de shows do mês" width="100%">
 
