@@ -8,7 +8,7 @@
 ![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white&style=for-the-badge&labelColor=0a0720)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white&style=for-the-badge&labelColor=0a0720)
 
-> **Repositório vitrine.** O motor é privado. Aqui estão o case, o roteiro, os arquivos usados e as decisões de edição.
+> **Repositório vitrine.** O motor é privado. Aqui estão o case, quadros reais da agenda de demonstração (com datas fictícias), o roteiro, os arquivos usados e as decisões de edição.
 
 ---
 
@@ -17,6 +17,22 @@
 Agenda do mês em vídeo vertical para cantores, DJs, bandas e casas de show postarem no Reels, no TikTok e no status. O modelo do cartaz de papel com a jaqueta rabiscada foi **aprovado como base das próximas agendas**, e já há artistas interessados.
 
 O formato segue o que os artistas realmente postam: a capa com o artista, a lista completa de shows e o vídeo passando **duas vezes no mesmo arquivo**, com a música do artista corrida, sem nenhum corte.
+
+---
+
+## 📸 Telas
+
+<div align="center"><img src="docs/telas/mergulho.gif" alt="Trecho real: a capa se fecha no rosto, mergulha pela lente dos óculos e abre a lista de shows" width="320"></div>
+
+<img src="docs/telas/abertura.jpg" alt="Capa pronta no quadro 0, mês se montando e artista entrando em fatias" width="100%">
+
+<img src="docs/telas/capa_se_montando.jpg" alt="Foto em 2,5D, desenhos nascendo na jaqueta e close no rosto" width="100%">
+
+<img src="docs/telas/mergulho_e_lista.jpg" alt="Câmera fechando nos óculos, mergulho pela lente no drop e lista com marcador" width="100%">
+
+<img src="docs/telas/volta_e_repeticao.jpg" alt="Marcador no último show, volta rebobinando e segunda passada" width="100%">
+
+<sub>Quadros reais da agenda de demonstração, com datas fictícias.</sub>
 
 ---
 
