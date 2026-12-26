@@ -34,7 +34,7 @@ O vídeo sai na vertical, pronto para postar. A capa com o artista já serve de 
 
 <div align="center">
 
-### 💬 Quer a sua agenda do mês animada?
+### Quer a sua agenda do mês animada?
 
 Cantores, DJs, bandas, casas de show e produtoras.
 
@@ -42,7 +42,7 @@ Cantores, DJs, bandas, casas de show e produtoras.
 <a href="https://heitorfmelo.github.io"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
 <a href="https://github.com/heitorfmelo"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/github.svg" alt="Todos os produtos" height="56"></a>
 
-**[💬 Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20GitHub%20(vitrine%20da%20agenda%20animada)%20e%20quero%20a%20minha%20agenda%20de%20shows%20animada.) · [🌐 Abrir o portfólio 3D](https://heitorfmelo.github.io) · [🧊 Ver todos os produtos](https://github.com/heitorfmelo)**
+[Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%2C%20Heitor!%20Vim%20pelo%20GitHub%20(vitrine%20da%20agenda%20animada)%20e%20quero%20a%20minha%20agenda%20de%20shows%20animada.) · [Abrir o portfólio 3D](https://heitorfmelo.github.io) · [Ver todos os produtos](https://github.com/heitorfmelo)
 
 <sub>© Nexora Team · Heitor Freitas Melo · Todos os direitos reservados. Repositório vitrine: o código-fonte não é público.</sub>
 
