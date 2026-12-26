@@ -1,15 +1,14 @@
 <a href="https://heitorfmelo.github.io"><img src="./assets/banner.svg" alt="Agenda Animada" width="100%"></a>
 
-# 🎤 Agenda Animada · A agenda de shows do mês em vídeo
+# Agenda de shows animada
 
 ![Status](https://img.shields.io/badge/Exemplo-22ff88?style=for-the-badge&labelColor=0a0720)
-![Formato](https://img.shields.io/badge/Reels_%C2%B7_TikTok_%C2%B7_Status-8b5cf6?style=for-the-badge&labelColor=0a0720)
 
-> **Repositório vitrine.** O vídeo abaixo é um exemplo, com datas fictícias. Cada cliente recebe arte e edição próprias, criadas para o artista e para o mês.
+> **Repositório vitrine.** O vídeo abaixo é um exemplo, com datas fictícias. Cada cliente recebe uma arte e uma edição feitas para ele.
 
 ---
 
-## 🎬 O resultado
+## O resultado
 
 <div align="center"><img src="docs/telas/exemplo.gif" alt="Trecho do exemplo: a capa com o artista e a lista de shows do mês" width="320"></div>
 
@@ -19,21 +18,15 @@
 
 ---
 
-## 🎤 Para quem
+## Para quem é
 
-Cantores, DJs, bandas, casas de show, produtoras e eventos que divulgam a agenda todo mês no Instagram, no TikTok e no status do WhatsApp.
+Cantores, DJs, bandas, casas de show, produtoras e eventos que divulgam a agenda do mês no Instagram, no TikTok e no status do WhatsApp.
 
-## ✨ O que vem na sua agenda
+O vídeo sai na vertical, pronto para postar. A capa com o artista já serve de miniatura no feed, e a lista mostra todos os shows do mês, com data e cidade. Entram a foto, o nome artístico, a logo e a música do artista.
 
-* 📱 Vídeo vertical pronto para postar no Reels, no TikTok e no status
-* 🖼️ Capa com o artista, que já serve de miniatura no feed
-* 📅 Todos os shows do mês, com data e cidade
-* 🎵 A sua foto, o seu nome artístico, a sua logo e a sua música
-* 🎨 Arte e edição feitas para você: cada cliente tem a própria, nada de modelo pronto
+## O que o artista manda
 
-## 📋 O que o artista manda
-
-1. Uma foto (ou um vídeo curto) com boa luz, olhando para a câmera.
+1. Uma foto, ou um vídeo curto, com boa luz e olhando para a câmera.
 2. Nome artístico, mês e a lista de shows.
 3. Logo e a música que quer usar.
 
